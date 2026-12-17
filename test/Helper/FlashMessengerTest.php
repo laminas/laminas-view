@@ -11,6 +11,9 @@ use Laminas\ServiceManager\Config;
 use Laminas\ServiceManager\ServiceManager;
 use Laminas\View\Helper\FlashMessenger;
 use Laminas\View\HelperPluginManager;
+use PHPUnit\Framework\Attributes\PreserveGlobalState;
+use PHPUnit\Framework\Attributes\RunInSeparateProcess;
+use PHPUnit\Framework\Attributes\WithoutErrorHandler;
 use PHPUnit\Framework\TestCase;
 use Psr\Container\ContainerInterface;
 
@@ -75,6 +78,7 @@ final class FlashMessengerTest extends TestCase
         return $sm;
     }
 
+    #[WithoutErrorHandler]
     public function testCanAssertPluginClass(): void
     {
         $this->assertEquals($this->mvcPluginClass, get_class($this->plugin));
@@ -82,6 +86,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertSame($this->plugin, $this->helper->getPluginFlashMessenger());
     }
 
+    #[WithoutErrorHandler]
     public function testCanRetrieveMessages(): void
     {
         $helper = $this->helper;
@@ -107,6 +112,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertTrue($this->plugin->hasErrorMessages());
     }
 
+    #[WithoutErrorHandler]
     public function testCanRetrieveCurrentMessages(): void
     {
         $helper = $this->helper;
@@ -129,6 +135,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertFalse($this->plugin->hasCurrentErrorMessages());
     }
 
+    #[WithoutErrorHandler]
     public function testCanProxyAndRetrieveMessagesFromPluginController(): void
     {
         $this->assertFalse($this->helper->hasMessages());
@@ -146,6 +153,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertTrue($this->helper->hasErrorMessages());
     }
 
+    #[WithoutErrorHandler]
     public function testCanProxyAndRetrieveCurrentMessagesFromPluginController(): void
     {
         $this->assertFalse($this->helper->hasCurrentMessages());
@@ -161,6 +169,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertTrue($this->helper->hasCurrentErrorMessages());
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfMessages(): void
     {
         $plugin = $this->createMock($this->mvcPluginClass);
@@ -185,10 +194,9 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
-    /**
-     * @runInSeparateProcess
-     * @preserveGlobalState disabled
-     */
+    #[WithoutErrorHandler]
+    #[RunInSeparateProcess]
+    #[PreserveGlobalState(false)]
     public function testCanDisplayListOfCurrentMessages(): void
     {
         $displayInfoAssertion = '';
@@ -202,6 +210,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfMessagesByDefaultParameters(): void
     {
         $helper = $this->helper;
@@ -212,6 +221,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfMessagesByDefaultCurrentParameters(): void
     {
         $helper = $this->helper;
@@ -222,6 +232,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfMessagesByInvoke(): void
     {
         $helper = $this->helper;
@@ -232,6 +243,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfCurrentMessagesByInvoke(): void
     {
         $helper = $this->helper;
@@ -242,6 +254,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfMessagesCustomised(): void
     {
         $this->seedMessages();
@@ -255,6 +268,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfCurrentMessagesCustomised(): void
     {
         $this->seedCurrentMessages();
@@ -268,6 +282,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfMessagesCustomisedSeparator(): void
     {
         $this->seedMessages();
@@ -281,6 +296,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfCurrentMessagesCustomisedSeparator(): void
     {
         $this->seedCurrentMessages();
@@ -294,6 +310,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfMessagesCustomisedByConfig(): void
     {
         $this->seedMessages();
@@ -317,6 +334,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfCurrentMessagesCustomisedByConfig(): void
     {
         $this->seedCurrentMessages();
@@ -338,6 +356,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfMessagesCustomisedByConfigSeparator(): void
     {
         $this->seedMessages();
@@ -362,6 +381,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanDisplayListOfCurrentMessagesCustomisedByConfigSeparator(): void
     {
         $this->seedCurrentMessages();
@@ -386,6 +406,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayInfoAssertion, $displayInfo);
     }
 
+    #[WithoutErrorHandler]
     public function testCanTranslateMessages(): void
     {
         $mockTranslator = $this->createMock(Translator::class);
@@ -404,6 +425,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayAssertion, $display);
     }
 
+    #[WithoutErrorHandler]
     public function testCanTranslateCurrentMessages(): void
     {
         $mockTranslator = $this->createMock(Translator::class);
@@ -422,11 +444,13 @@ final class FlashMessengerTest extends TestCase
         $this->assertEquals($displayAssertion, $display);
     }
 
+    #[WithoutErrorHandler]
     public function testAutoEscapeDefaultsToTrue(): void
     {
         $this->assertTrue($this->helper->getAutoEscape());
     }
 
+    #[WithoutErrorHandler]
     public function testCanSetAutoEscape(): void
     {
         $this->helper->setAutoEscape(false);
@@ -436,6 +460,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertTrue($this->helper->getAutoEscape());
     }
 
+    #[WithoutErrorHandler]
     public function testMessageIsEscapedByDefault(): void
     {
         $helper = new FlashMessenger();
@@ -447,6 +472,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertSame($displayAssertion, $display);
     }
 
+    #[WithoutErrorHandler]
     public function testMessageIsNotEscapedWhenAutoEscapeIsFalse(): void
     {
         $helper = new FlashMessenger();
@@ -459,6 +485,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertSame($displayAssertion, $display);
     }
 
+    #[WithoutErrorHandler]
     public function testCanSetAutoEscapeOnRender(): void
     {
         $helper = new FlashMessenger();
@@ -470,6 +497,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertSame($displayAssertion, $display);
     }
 
+    #[WithoutErrorHandler]
     public function testRenderUsesCurrentAutoEscapeByDefault(): void
     {
         $helper = new FlashMessenger();
@@ -491,6 +519,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertSame($displayAssertion, $display);
     }
 
+    #[WithoutErrorHandler]
     public function testCurrentMessageIsEscapedByDefault(): void
     {
         $this->helper->addMessage('Foo<br />bar');
@@ -500,6 +529,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertSame($displayAssertion, $display);
     }
 
+    #[WithoutErrorHandler]
     public function testCurrentMessageIsNotEscapedWhenAutoEscapeIsFalse(): void
     {
         $this->helper->addMessage('Foo<br />bar');
@@ -510,6 +540,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertSame($displayAssertion, $display);
     }
 
+    #[WithoutErrorHandler]
     public function testCanSetAutoEscapeOnRenderCurrent(): void
     {
         $this->helper->addMessage('Foo<br />bar');
@@ -519,6 +550,7 @@ final class FlashMessengerTest extends TestCase
         $this->assertSame($displayAssertion, $display);
     }
 
+    #[WithoutErrorHandler]
     public function testRenderCurrentUsesCurrentAutoEscapeByDefault(): void
     {
         $this->helper->addMessage('Foo<br />bar');
