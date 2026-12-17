@@ -17,7 +17,7 @@ use function trim;
  */
 final class GravatarImage
 {
-    private const GRAVATAR_URL = '//www.gravatar.com/avatar';
+    private const string GRAVATAR_URL = '//www.gravatar.com/avatar';
 
     /**
      * RATING_* constants describe the "rating" of the avatar image that is most suitable for your audience.

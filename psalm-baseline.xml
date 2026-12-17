@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="6.13.1@1e3b7f0a8ab32b23197b91107adc0a7ed8a05b51">
+<files psalm-version="6.21.5@50b1ef4fdac7d0a092a1fcea2e46bf4974b932bf">
   <file src="bin/templatemap_generator.php">
     <PossiblyFalseArgument>
       <code><![CDATA[$realPath]]></code>
@@ -13,6 +13,9 @@
     <DeprecatedClass>
       <code><![CDATA[AbstractHelper]]></code>
     </DeprecatedClass>
+    <MissingClassConstType>
+      <code><![CDATA[EOL = PHP_EOL]]></code>
+    </MissingClassConstType>
     <MissingConstructor>
       <code><![CDATA[$closingBracket]]></code>
       <code><![CDATA[$closingBracket]]></code>
@@ -30,12 +33,12 @@
     <MixedArgument>
       <code><![CDATA[$val]]></code>
     </MixedArgument>
+    <MixedArgumentTypeCoercion>
+      <code><![CDATA[$attribs]]></code>
+    </MixedArgumentTypeCoercion>
     <MixedAssignment>
       <code><![CDATA[$val]]></code>
     </MixedAssignment>
-    <PossiblyInvalidArgument>
-      <code><![CDATA[$attribs]]></code>
-    </PossiblyInvalidArgument>
     <PossiblyNullReference>
       <code><![CDATA[plugin]]></code>
       <code><![CDATA[plugin]]></code>
@@ -185,6 +188,11 @@
     <DeprecatedClass>
       <code><![CDATA[Helper\AbstractHelper]]></code>
     </DeprecatedClass>
+    <MissingClassConstType>
+      <code><![CDATA[RECURSE_ARRAY  = 0x01]]></code>
+      <code><![CDATA[RECURSE_NONE   = 0x00]]></code>
+      <code><![CDATA[RECURSE_OBJECT = 0x02]]></code>
+    </MissingClassConstType>
     <MixedAssignment>
       <code><![CDATA[$v]]></code>
       <code><![CDATA[$value[$k]]]></code>
@@ -824,10 +832,6 @@
       <code><![CDATA[$minDepth]]></code>
       <code><![CDATA[$minDepth]]></code>
     </MissingConstructor>
-    <MixedArgument>
-      <code><![CDATA[$page->getTextDomain()]]></code>
-      <code><![CDATA[$page->getTextDomain()]]></code>
-    </MixedArgument>
     <MixedAssignment>
       <code><![CDATA[$container]]></code>
       <code><![CDATA[$container]]></code>
@@ -847,6 +851,7 @@
       <code><![CDATA[strrpos($prefix, '\\')]]></code>
     </PossiblyFalseArgument>
     <PossiblyNullArgument>
+      <code><![CDATA[$page->getLabel()]]></code>
       <code><![CDATA[$page->getTitle()]]></code>
     </PossiblyNullArgument>
     <PossiblyNullPropertyAssignmentValue>
@@ -854,7 +859,6 @@
       <code><![CDATA[$minDepth]]></code>
     </PossiblyNullPropertyAssignmentValue>
     <PossiblyNullReference>
-      <code><![CDATA[attach]]></code>
       <code><![CDATA[getParent]]></code>
       <code><![CDATA[plugin]]></code>
     </PossiblyNullReference>
@@ -955,9 +959,6 @@
       <code><![CDATA[plugin]]></code>
       <code><![CDATA[plugin]]></code>
     </UndefinedInterfaceMethod>
-    <UndefinedMagicMethod>
-      <code><![CDATA[getParent]]></code>
-    </UndefinedMagicMethod>
   </file>
   <file src="src/Helper/Navigation/HelperInterface.php">
     <PossiblyUnusedReturnValue>
@@ -977,6 +978,25 @@
     <InvalidOperand>
       <code><![CDATA[$relFlag]]></code>
     </InvalidOperand>
+    <MissingClassConstType>
+      <code><![CDATA[RENDER_ALL        = 0xffff]]></code>
+      <code><![CDATA[RENDER_ALTERNATE  = 0x0001]]></code>
+      <code><![CDATA[RENDER_APPENDIX   = 0x1000]]></code>
+      <code><![CDATA[RENDER_BOOKMARK   = 0x4000]]></code>
+      <code><![CDATA[RENDER_CHAPTER    = 0x0200]]></code>
+      <code><![CDATA[RENDER_CONTENTS   = 0x0020]]></code>
+      <code><![CDATA[RENDER_COPYRIGHT  = 0x0100]]></code>
+      <code><![CDATA[RENDER_CUSTOM     = 0x8000]]></code>
+      <code><![CDATA[RENDER_GLOSSARY   = 0x0080]]></code>
+      <code><![CDATA[RENDER_HELP       = 0x2000]]></code>
+      <code><![CDATA[RENDER_INDEX      = 0x0040]]></code>
+      <code><![CDATA[RENDER_NEXT       = 0x0008]]></code>
+      <code><![CDATA[RENDER_PREV       = 0x0010]]></code>
+      <code><![CDATA[RENDER_SECTION    = 0x0400]]></code>
+      <code><![CDATA[RENDER_START      = 0x0004]]></code>
+      <code><![CDATA[RENDER_STYLESHEET = 0x0002]]></code>
+      <code><![CDATA[RENDER_SUBSECTION = 0x0800]]></code>
+    </MissingClassConstType>
     <MissingConstructor>
       <code><![CDATA[$root]]></code>
     </MissingConstructor>
@@ -991,6 +1011,7 @@
       <code><![CDATA[$type]]></code>
     </MixedArgument>
     <MixedArgumentTypeCoercion>
+      <code><![CDATA[$mixed]]></code>
       <code><![CDATA[$relation]]></code>
     </MixedArgumentTypeCoercion>
     <MixedArrayOffset>
@@ -1099,8 +1120,6 @@
       <code><![CDATA[$options['ulClass']]]></code>
       <code><![CDATA[$page]]></code>
       <code><![CDATA[$page]]></code>
-      <code><![CDATA[$page->getTextDomain()]]></code>
-      <code><![CDATA[$page->getTextDomain()]]></code>
       <code><![CDATA[$partial[0]]]></code>
       <code><![CDATA[$subPage]]></code>
     </MixedArgument>
@@ -1143,6 +1162,7 @@
       <code><![CDATA[$container]]></code>
     </MoreSpecificImplementedParamType>
     <PossiblyNullArgument>
+      <code><![CDATA[$page->getLabel()]]></code>
       <code><![CDATA[$page->getTitle()]]></code>
     </PossiblyNullArgument>
     <PossiblyNullOperand>
@@ -1224,6 +1244,10 @@
     <DeprecatedInterface>
       <code><![CDATA[Sitemap]]></code>
     </DeprecatedInterface>
+    <MissingClassConstType>
+      <code><![CDATA[SITEMAP_NS = 'http://www.sitemaps.org/schemas/sitemap/0.9']]></code>
+      <code><![CDATA[SITEMAP_XSD = 'http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd']]></code>
+    </MissingClassConstType>
     <MissingConstructor>
       <code><![CDATA[$serverUrl]]></code>
     </MissingConstructor>
@@ -1452,6 +1476,11 @@
     <InvalidReturnType>
       <code><![CDATA[int]]></code>
     </InvalidReturnType>
+    <MissingClassConstType>
+      <code><![CDATA[APPEND = 'APPEND']]></code>
+      <code><![CDATA[PREPEND = 'PREPEND']]></code>
+      <code><![CDATA[SET = 'SET']]></code>
+    </MissingClassConstType>
     <MixedArgumentTypeCoercion>
       <code><![CDATA[$items]]></code>
     </MixedArgumentTypeCoercion>
@@ -1759,6 +1788,9 @@
       <code><![CDATA[$params]]></code>
       <code><![CDATA[$reuseMatchedParams]]></code>
     </NoValue>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$options]]></code>
+    </PossiblyInvalidArgument>
     <UnusedVariable>
       <code><![CDATA[$reuseMatchedParams]]></code>
     </UnusedVariable>
@@ -1842,6 +1874,9 @@
     <InvalidExtendClass>
       <code><![CDATA[ViewModel]]></code>
     </InvalidExtendClass>
+    <MissingClassConstType>
+      <code><![CDATA[RESULT = 'result']]></code>
+    </MissingClassConstType>
     <MixedReturnStatement>
       <code><![CDATA[$this->options['errorLevel']]]></code>
     </MixedReturnStatement>
@@ -1915,9 +1950,9 @@
       <code><![CDATA[gettype($variables)]]></code>
       <code><![CDATA[is_array($options)]]></code>
     </DocblockTypeContradiction>
-    <LessSpecificImplementedReturnType>
+    <ImplementedReturnTypeMismatch>
       <code><![CDATA[array|ArrayAccess|Traversable]]></code>
-    </LessSpecificImplementedReturnType>
+    </ImplementedReturnTypeMismatch>
     <MixedArgumentTypeCoercion>
       <code><![CDATA[$key]]></code>
     </MixedArgumentTypeCoercion>
@@ -1948,15 +1983,15 @@
     <DeprecatedMethod>
       <code><![CDATA[getOptions]]></code>
     </DeprecatedMethod>
+    <ImplementedParamTypeMismatch>
+      <code><![CDATA[$values]]></code>
+    </ImplementedParamTypeMismatch>
     <MixedAssignment>
       <code><![CDATA[$value]]></code>
     </MixedAssignment>
     <MixedOperand>
       <code><![CDATA[$this->getFilterChain()->filter($values['result'])]]></code>
     </MixedOperand>
-    <MoreSpecificImplementedParamType>
-      <code><![CDATA[$values]]></code>
-    </MoreSpecificImplementedParamType>
     <ParamNameMismatch>
       <code><![CDATA[$model]]></code>
     </ParamNameMismatch>
@@ -2091,6 +2126,9 @@
       <code><![CDATA[$this->__content]]></code>
       <code><![CDATA[$this->__templateResolver->resolve($name, $this)]]></code>
     </FalsableReturnStatement>
+    <ImplementedParamTypeMismatch>
+      <code><![CDATA[$values]]></code>
+    </ImplementedParamTypeMismatch>
     <InvalidNullableReturnType>
       <code><![CDATA[string|Resolver]]></code>
     </InvalidNullableReturnType>
@@ -2115,9 +2153,6 @@
       <code><![CDATA[$this->__vars[$key]]]></code>
       <code><![CDATA[$this->getHelperPluginManager()->get($name, $options)]]></code>
     </MixedReturnStatement>
-    <MoreSpecificImplementedParamType>
-      <code><![CDATA[$values]]></code>
-    </MoreSpecificImplementedParamType>
     <NullableReturnStatement>
       <code><![CDATA[$this->__templateResolver]]></code>
     </NullableReturnStatement>
@@ -2127,6 +2162,9 @@
     <PossiblyFalsePropertyAssignmentValue>
       <code><![CDATA[ob_get_clean()]]></code>
     </PossiblyFalsePropertyAssignmentValue>
+    <PossiblyInvalidArgument>
+      <code><![CDATA[$values]]></code>
+    </PossiblyInvalidArgument>
     <PossiblyInvalidPropertyAssignmentValue>
       <code><![CDATA[$this->resolver($this->__template)]]></code>
     </PossiblyInvalidPropertyAssignmentValue>
@@ -2412,6 +2450,9 @@
     <ImplementedReturnTypeMismatch>
       <code><![CDATA[View]]></code>
     </ImplementedReturnTypeMismatch>
+    <InvalidArgument>
+      <code><![CDATA[$options]]></code>
+    </InvalidArgument>
     <MissingClosureParamType>
       <code><![CDATA[$result]]></code>
     </MissingClosureParamType>
@@ -3117,6 +3158,11 @@
     <InvalidFalsableReturnType>
       <code><![CDATA[string]]></code>
     </InvalidFalsableReturnType>
+    <MixedArgumentTypeCoercion>
+      <code><![CDATA[$config['nav_test1']]]></code>
+      <code><![CDATA[$config['nav_test2']]]></code>
+      <code><![CDATA[$config['nav_test3']]]></code>
+    </MixedArgumentTypeCoercion>
   </file>
   <file src="test/Helper/Navigation/BreadcrumbsTest.php">
     <DeprecatedClass>
@@ -3380,6 +3426,13 @@
       <code><![CDATA[$acl['acl']]]></code>
       <code><![CDATA[$acl['acl']]]></code>
     </MixedArgument>
+    <MixedArgumentTypeCoercion>
+      <code><![CDATA[$pages]]></code>
+      <code><![CDATA[$this->nav2->toArray()]]></code>
+      <code><![CDATA[$this->nav2->toArray()]]></code>
+      <code><![CDATA[$this->nav2->toArray()]]></code>
+      <code><![CDATA[$this->nav2->toArray()]]></code>
+    </MixedArgumentTypeCoercion>
     <MixedAssignment>
       <code><![CDATA[$p]]></code>
       <code><![CDATA[$page]]></code>
@@ -3543,6 +3596,7 @@
       <code><![CDATA[new Helper\PaginationControl()]]></code>
     </DeprecatedClass>
     <DeprecatedMethod>
+      <code><![CDATA[Paginator\Paginator::setDefaultScrollingStyle('All')]]></code>
       <code><![CDATA[setResolver]]></code>
       <code><![CDATA[setVars]]></code>
       <code><![CDATA[setVars]]></code>
@@ -4034,10 +4088,46 @@
       <code><![CDATA[new UrlHelper()]]></code>
       <code><![CDATA[new UrlHelper()]]></code>
     </DeprecatedClass>
+    <IncompatibleTypeParameters>
+      <code><![CDATA[$router]]></code>
+      <code><![CDATA[$router]]></code>
+      <code><![CDATA[$router]]></code>
+      <code><![CDATA[$router]]></code>
+      <code><![CDATA[[
+            'type'         => Segment::class,
+            'options'      => [
+                'route'    => '/:controller/:action',
+                'defaults' => [
+                    ModuleRouteListener::MODULE_NAMESPACE => 'LaminasTest\Mvc\Controller\TestAsset',
+                    'controller'                          => 'SampleController',
+                    'action'                              => 'Dash',
+                ],
+            ],
+            'child_routes' => [
+                'wildcard' => [
+                    'type'    => Wildcard::class,
+                    'options' => [
+                        'param_delimiter'     => '=',
+                        'key_value_delimiter' => '%',
+                    ],
+                ],
+            ],
+        ]]]></code>
+      <code><![CDATA[[
+            'type'    => Literal::class,
+            'options' => [
+                'route' => '/',
+            ],
+        ]]]></code>
+      <code><![CDATA[[
+            'type'    => Segment::class,
+            'options' => [
+                'route' => '/:controller[/:action]',
+            ],
+        ]]]></code>
+    </IncompatibleTypeParameters>
     <InvalidArgument>
       <code><![CDATA[$it]]></code>
-      <code><![CDATA[$router]]></code>
-      <code><![CDATA[$router]]></code>
       <code><![CDATA['invalid params']]></code>
       <code><![CDATA[true]]></code>
       <code><![CDATA[true]]></code>
@@ -4158,12 +4248,9 @@
       <code><![CDATA[new stdClass()]]></code>
     </InvalidArgument>
     <MixedArgumentTypeCoercion>
-      <code><![CDATA[$options]]></code>
+      <code><![CDATA[$variables]]></code>
       <code><![CDATA[$vars]]></code>
     </MixedArgumentTypeCoercion>
-    <PossiblyInvalidArgument>
-      <code><![CDATA[$variables]]></code>
-    </PossiblyInvalidArgument>
     <PossiblyInvalidArrayAccess>
       <code><![CDATA[$variables['foo']]]></code>
     </PossiblyInvalidArrayAccess>
