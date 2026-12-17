@@ -21,7 +21,7 @@ use stdClass;
 use function extension_loaded;
 use function restore_error_handler;
 use function set_error_handler;
-use function spl_object_hash;
+use function spl_object_id;
 use function str_replace;
 
 use const PHP_EOL;
@@ -472,13 +472,13 @@ final class NavigationTest extends AbstractTestCase
         $helper->setServiceLocator($sm);
 
         $menu     = $helper('nav1')->menu();
-        $actual   = spl_object_hash($nav1);
-        $expected = spl_object_hash($menu->getContainer());
+        $actual   = spl_object_id($nav1);
+        $expected = spl_object_id($menu->getContainer());
         $this->assertEquals($expected, $actual);
 
         $menu     = $helper('nav2')->menu();
-        $actual   = spl_object_hash($nav2);
-        $expected = spl_object_hash($menu->getContainer());
+        $actual   = spl_object_id($nav2);
+        $expected = spl_object_id($menu->getContainer());
         $this->assertEquals($expected, $actual);
     }
 
@@ -494,17 +494,17 @@ final class NavigationTest extends AbstractTestCase
         $helper->setServiceLocator($sm);
 
         $menu     = $helper('nav1')->menu();
-        $actual   = spl_object_hash($nav1);
-        $expected = spl_object_hash($menu->getContainer());
+        $actual   = spl_object_id($nav1);
+        $expected = spl_object_id($menu->getContainer());
         $this->assertEquals($expected, $actual);
 
         $breadcrumbs = $helper('nav2')->breadcrumbs();
-        $actual      = spl_object_hash($nav2);
-        $expected    = spl_object_hash($breadcrumbs->getContainer());
+        $actual      = spl_object_id($nav2);
+        $expected    = spl_object_id($breadcrumbs->getContainer());
         $this->assertEquals($expected, $actual);
 
         $links    = $helper()->links();
-        $expected = spl_object_hash($links->getContainer());
+        $expected = spl_object_id($links->getContainer());
         $this->assertEquals($expected, $actual);
     }
 
@@ -519,16 +519,16 @@ final class NavigationTest extends AbstractTestCase
 
         // Tests
         $menu     = $helper('nav1')->menu();
-        $actual   = spl_object_hash($nav1);
-        $expected = spl_object_hash($menu->getContainer());
+        $actual   = spl_object_id($nav1);
+        $expected = spl_object_id($menu->getContainer());
         $this->assertEquals($expected, $actual);
 
         $breadcrumbs = $helper('nav1')->breadcrumbs();
-        $expected    = spl_object_hash($breadcrumbs->getContainer());
+        $expected    = spl_object_id($breadcrumbs->getContainer());
         $this->assertEquals($expected, $actual);
 
         $links    = $helper()->links();
-        $expected = spl_object_hash($links->getContainer());
+        $expected = spl_object_id($links->getContainer());
         $this->assertEquals($expected, $actual);
     }
 
@@ -543,16 +543,16 @@ final class NavigationTest extends AbstractTestCase
 
         // Test
         $menu     = $helper('nav1')->menu();
-        $actual   = spl_object_hash($nav1);
-        $expected = spl_object_hash($menu->getContainer());
+        $actual   = spl_object_id($nav1);
+        $expected = spl_object_id($menu->getContainer());
         $this->assertEquals($expected, $actual);
 
         $menu     = $helper('nav1')->menu();
-        $expected = spl_object_hash($menu->getContainer());
+        $expected = spl_object_id($menu->getContainer());
         $this->assertEquals($expected, $actual);
 
         $menu     = $helper()->menu();
-        $expected = spl_object_hash($menu->getContainer());
+        $expected = spl_object_id($menu->getContainer());
         $this->assertEquals($expected, $actual);
     }
 

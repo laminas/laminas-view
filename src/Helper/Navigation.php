@@ -14,7 +14,7 @@ use Laminas\View\Renderer\RendererInterface as Renderer;
 use function assert;
 use function call_user_func_array;
 use function method_exists;
-use function spl_object_hash;
+use function spl_object_id;
 use function sprintf;
 
 /**
@@ -171,7 +171,7 @@ class Navigation extends AbstractNavigationHelper
         $helper = $plugins->get($proxy);
         assert($helper instanceof NavigationHelper);
         $container = $this->getContainer();
-        $hash      = spl_object_hash($container) . spl_object_hash($helper);
+        $hash      = spl_object_id($container) . spl_object_id($helper);
 
         if (! isset($this->injected[$hash])) {
             $helper->setContainer();

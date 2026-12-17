@@ -18,14 +18,14 @@
     "config": {
         "sort-packages": true,
         "platform": {
-            "php": "8.1.99"
+            "php": "8.3.99"
         },
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": true
         }
     },
     "require": {
-        "php": "~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
         "ext-dom": "*",
         "ext-filter": "*",
         "ext-json": "*",
@@ -37,24 +37,24 @@
         "psr/container": "^1 || ^2"
     },
     "require-dev": {
-        "laminas/laminas-authentication": "^2.18",
+        "laminas/laminas-authentication": "^2.21",
         "laminas/laminas-coding-standard": "~3.1.0",
-        "laminas/laminas-feed": "^2.25.0",
-        "laminas/laminas-filter": "^2.41",
-        "laminas/laminas-http": "^2.22",
-        "laminas/laminas-i18n": "^2.30.0",
-        "laminas/laminas-modulemanager": "^2.18",
+        "laminas/laminas-feed": "^2.27.0",
+        "laminas/laminas-filter": "^2.43.1",
+        "laminas/laminas-http": "^2.23.2",
+        "laminas/laminas-i18n": "^2.33.0",
+        "laminas/laminas-modulemanager": "^2.19",
         "laminas/laminas-mvc": "^3.8.0",
         "laminas/laminas-mvc-i18n": "^1.9",
         "laminas/laminas-mvc-plugin-flashmessenger": "^1.11.0",
-        "laminas/laminas-navigation": "^2.21.0",
-        "laminas/laminas-paginator": "^2.20.0",
-        "laminas/laminas-permissions-acl": "^2.17",
-        "laminas/laminas-router": "^3.14.0",
-        "laminas/laminas-uri": "^2.13",
-        "phpunit/phpunit": "^10.5.58",
-        "psalm/plugin-phpunit": "^0.19.5",
-        "vimeo/psalm": "^6.13.1"
+        "laminas/laminas-navigation": "^2.24.0",
+        "laminas/laminas-paginator": "^2.23.0",
+        "laminas/laminas-permissions-acl": "^2.19",
+        "laminas/laminas-router": "^3.19.0",
+        "laminas/laminas-uri": "^2.14",
+        "phpunit/phpunit": "^10.5.67",
+        "psalm/plugin-phpunit": "^0.19.7",
+        "vimeo/psalm": "^6.21.5"
     },
     "conflict": {
         "container-interop/container-interop": "<1.2",
