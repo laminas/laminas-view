@@ -79,16 +79,16 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.24.0",
+            "version": "0.24.13",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "fee44d169e878988a9224bd806e18b81e9c15412"
+                "reference": "80e4818be53f1548549d5888c5495f342db16965"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/fee44d169e878988a9224bd806e18b81e9c15412",
-                "reference": "fee44d169e878988a9224bd806e18b81e9c15412",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/80e4818be53f1548549d5888c5495f342db16965",
+                "reference": "80e4818be53f1548549d5888c5495f342db16965",
                 "shasum": ""
             },
             "require": {
@@ -152,7 +152,7 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.24.0"
+                "source": "https://github.com/boundwize/structarmed/tree/0.24.13"
             },
             "funding": [
                 {
@@ -164,8 +164,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-19T04:41:12+00:00",
-            "published-time": "2026-12-19T04:41:40+00:00"
+            "time": "2026-12-25T07:48:50+00:00",
+            "published-time": "2026-12-25T07:49:18+00:00"
         },
         {
             "name": "fidry/cpu-core-counter",
